@@ -5,6 +5,7 @@
  * Description: Editor masivo de productos WooCommerce con IA (Groq). Editá precios, stock, títulos y generá descripciones con IA para toda una categoría sin entrar producto por producto.
  * Version:     1.0.0
  * Author:      Juvi Web
+ * Author URI:  https://juviweb.com
  * Requires at least: 6.0
  * Requires PHP: 8.0
  * License:     GPL-2.0+
